@@ -96,3 +96,37 @@ POC/
   <POC idea 2>/
   <POC idea 3>/
 ```
+
+## Naming Conventions
+
+Refer to the [Google Style Guide](http://google.github.io/styleguide/cppguide.html#Naming).
+
+### General
+
+Names should be descriptive; avoid abbreviation.
+
+Give as descriptive a name as possible, within reason. Do not worry about saving horizontal space as it is far more important to make your code immediately understandable by a new reader. Do not use abbreviations that are ambiguous or unfamiliar to readers outside your project, and do not abbreviate by deleting letters within a word.
+
+### File Names
+
+Filenames should be all lowercase and can include dashes (-).
+
+### Type Names
+
+Type names start with a capital letter and have a capital letter for each new word, with no underscores: `MyExcitingClass`, `MyExcitingEnum`.
+
+### Variable Names
+
+The names of variables (including function parameters) and data members are all lowercase, with underscores between words. Data members of classes (but not structs) additionally have trailing underscores. For instance: `a_local_variable`, `a_struct_data_member`, `a_class_data_member_`.
+
+#### Common Variable Names
+
+#### Class Data Members
+
+Data members of classes, both static and non-static, are named like ordinary nonmember variables, but with a trailing underscore.
+
+#### Struct Data Members
+
+### Constant Names
+
+### Function Names
