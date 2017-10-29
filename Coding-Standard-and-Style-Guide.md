@@ -86,6 +86,8 @@ README for the core
 
 ### POC Repository
 
+Create a new directory for each POC.
+
 ```
 POC/
   <POC idea 1>/
