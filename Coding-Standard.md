@@ -1,0 +1,3 @@
+# Coding Standard
+
+[insert content]
