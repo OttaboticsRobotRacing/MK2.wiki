@@ -4,7 +4,7 @@
 
 1. Clone the MK2 repo using `git clone https://github.com/OttaboticsRobotRacing/MK2.git`
 2. Copy `modules/sample/Makefile` to your working directory
-3. Your working directory should follow the coding standard defined in https://github.com/OttaboticsRobotRacing/MK2/wiki/Coding-Standard
+3. Your working directory should follow the [coding standard](https://github.com/OttaboticsRobotRacing/MK2/wiki/Coding-Standard-and-Style-Guide)
 
 ## Modify the Makefile
 
